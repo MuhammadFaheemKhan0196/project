@@ -1,0 +1,272 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    overflow-x: hidden;
+    background-color: rgba(246, 248, 249, 1);
+}
+
+
+.listing{
+    height: 2650px;
+}
+
+
+.listing .bar{
+    display: none;
+}
+
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    height: 80px;
+
+}
+
+
+
+
+
+
+
+
+.nav-bar .logo {
+    font-family: "Playball", cursive;
+    font-weight: 600;
+    font-style: normal;
+    size: 32px;
+    width: 113px;
+    height: 30px;
+    position: relative;
+    left: 100px; 
+     top: 22px;
+    color: #111111;
+    font-size: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+.nav-bar .link {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+    top: 38px;
+    left: 445px;
+
+}
+
+
+.nav-bar .link a {
+    color: #7F879E;
+    text-decoration: none;
+}
+
+.nav-bar .btn {
+    width: 140px;
+    height: 46px;
+    position: relative;
+    top: 21px;
+    right: 10px;
+    bottom: 17px;
+    left: px;
+    gap: 10px;
+    background-color: #B7E08A;
+    border: none;
+    border-radius: 10px;
+
+}
+
+.nav-bar:hover {
+    border: 2px solid #8f4dc6;
+}
+
+
+.nav-bar .bar{
+    display: none;
+}
+
+
+
+
+.main-heading{
+    position: relative;
+    left: 250px;
+    top:  150px;
+    height: 57px;
+    width: 597px;
+    font-size: 44px;
+    font-weight: 700;
+    font-family: "sora";
+    line-height: 130%;
+    color: rgba(37, 42, 63, 1);
+}
+
+
+
+.search-flex{
+    width: 820px;
+    height: 68px;
+    border-radius: 16px;
+   background-color: white;
+   position: relative;
+   top: 200px;
+   left: 200px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+
+
+.search-flex .search {
+   display: flex;
+   gap: 10px;
+   padding-left: 20px;
+}
+
+
+.search-flex .search .icon{
+    width: 19px;
+    height: 19px;
+    color: rgba(56, 96, 226, 1);
+}
+
+.search-flex .search .para{
+    width: 134px;
+    height: 21px;
+    font-family: "sora";
+    font-weight: 600;
+    font-size: 16px;
+    color: rgba(127, 135, 158, 1);
+}
+
+
+
+.search-flex .btn{
+    width: 164px;
+    height: 56px;
+    background-color: rgba(183, 224, 138, 1);
+    border-radius: 12px;
+       display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+
+.search-flex .btn button{
+    border: none;
+    background-color: rgba(183, 224, 138, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+
+
+   .main-para{
+    position: relative;
+    top: 250px;
+    left: 360px;
+    width: 496px;
+    height: 21px;
+    font-family: "sora";
+    font-size: 16px;
+    color: rgba(127, 135, 158, 1);
+}
+
+
+
+
+.card-flex{
+    position: relative;
+    top: 400px;
+    width: 1240px;
+    height: 259px;
+    display: flex;
+    gap: 5px;
+}
+
+
+
+.card-flex .card1{
+    width: 400px;
+    height: 259px;
+    border-radius: 16px;
+    background-color: white;
+      display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.card-flex .card1 .content{
+    width: 352px;
+    height: 211px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+
+.card-flex .card1 .content .icon{
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    background-color: rgba(249, 249, 249, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+color: rgba(17, 17, 17, 1);
+
+}
+
+
+
+
+.card-flex .card1 .content .head-para{
+    height: 105px;
+    width: 352px;
+
+}
+.card-flex .card1 .content .head-para .heading{
+    width: 400px;
+    height: 31px;
+    font-family: "sora";
+    font-weight: 700;
+    font-size: 24px;
+    display: flex;
+position: relative;
+left: 100px;
+}
+
+
+.card-flex .card1 .content .head-para .para{
+    
+    width: 352px;
+    height: 58px;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    color: rgba(127, 135, 158, 1);
+    position: relative;
+    left: 10px;
+    top: 10px;
+}
+

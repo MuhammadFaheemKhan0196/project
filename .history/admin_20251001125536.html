@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - AyEstate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playball&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./admin-dashboard.css">
+</head>
+<body>
+    <!-- Admin Header -->
+    <header class="admin-header">
+        <div class="header-content">
+            <div class="logo">
+                <h1>AyEstate</h1>
+                <span>Admin Panel</span>
+            </div>
+            <div class="admin-actions">
+                <button class="btn btn-secondary" onclick="goToHomepage()">
+                    <i class="fas fa-home"></i> View Website
+                </button>
+                <button class="btn btn-danger" onclick="logoutAdmin()">
+                    <i class="fas fa-sign-out-alt"></i> Logout
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Admin Dashboard -->
+    <div class="admin-container">
+        <!-- Sidebar Navigation -->
+        <nav class="admin-sidebar">
+            <ul class="sidebar-menu">
+                <li class="menu-item active" data-tab="dashboard">
+                    <i class="fas fa-tachometer-alt"></i>
+                    <span>Dashboard</span>
+                </li>
+                <li class="menu-item" data-tab="property-management">
+                    <i class="fas fa-home"></i>
+                    <span>Property Management</span>
+                </li>
+                <li class="menu-item" data-tab="content-management">
+                    <i class="fas fa-edit"></i>
+                    <span>Content Management</span>
+                </li>
+                <li class="menu-item" data-tab="color-management">
+                    <i class="fas fa-palette"></i>
+                    <span>Color Management</span>
+                </li>
+                <li class="menu-item" data-tab="settings">
+                    <i class="fas fa-cog"></i>
+                    <span>Settings</span>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Main Content Area -->
+        <main class="admin-main">
+            <!-- Dashboard Tab -->
+            <div class="tab-content active" id="dashboard">
+                <h2>Admin Dashboard</h2>
+                <div class="dashboard-stats">
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-home"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3 id="totalProperties">0</h3>
+                            <p>Total Properties</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>1,234</h3>
+                            <p>Website Views</p>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-info">
+                            <h3>89</h3>
+                            <p>Active Users</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recent-activity">
+                    <h3>Quick Actions</h3>
+                    <div class="activity-list">
+                        <div class="activity-item" onclick="switchTab('property-management')">
+                            <i class="fas fa-plus-circle"></i>
+                            <div class="activity-content">
+                                <p>Add New Property</p>
+                                <span>Manage your property listings</span>
+                            </div>
+                        </div>
+                        <div class="activity-item" onclick="switchTab('content-management')">
+                            <i class="fas fa-edit"></i>
+                            <div class="activity-content">
+                                <p>Edit Website Content</p>
+                                <span>Update text and information</span>
+                            </div>
+                        </div>
+                        <div class="activity-item" onclick="switchTab('color-management')">
+                            <i class="fas fa-palette"></i>
+                            <div class="activity-content">
+                                <p>Change Theme Colors</p>
+                                <span>Customize website appearance</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Property Management Tab -->
+            <div class="tab-content" id="property-management">
+                <h2>Property Management</h2>
+                
+                <div class="card">
+                    <h3>Add New Property</h3>
+                    <form class="property-form" id="propertyForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Property Name *</label>
+                                <input type="text" id="propertyName" class="form-input" placeholder="Enter property name" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Category *</label>
+                                <input type="text" id="propertyCategory" class="form-input" placeholder="e.g., Oceanfront, Luxury Villa" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Price *</label>
+                                <input type="number" id="propertyPrice" class="form-input" placeholder="Enter price" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Location</label>
+                                <input type="text" id="propertyLocation" class="form-input" placeholder="Enter location">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Description</label>
+                            <textarea id="propertyDescription" class="form-input" rows="3" placeholder="Enter property description"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <label>Property Image URL *</label>
+                            <input type="text" id="propertyImage" class="form-input" placeholder="Enter image URL (e.g., ./images/property1.jpg)" required>
+                            <small>Use your existing image paths: ./images/property1.jpg, ./images/property2.png.jpg, etc.</small>
+                        </div>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-plus"></i> Add Property
+                        </button>
+                    </form>
+
+                    <div class="sample-properties" style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #eee;">
+                        <h4>Quick Setup - Add Sample Properties</h4>
+                        <p style="color: #666; margin-bottom: 15px;">Add pre-configured sample properties to get started quickly.</p>
+                        <button class="btn btn-primary" onclick="addSampleProperties()">
+                            <i class="fas fa-database"></i> Add 4 Sample Properties
+                        </button>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Existing Properties</h3>
+                    <div class="property-list" id="propertyList">
+                        <div class="loading-message">Loading properties...</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Content Management Tab -->
+            <div class="tab-content" id="content-management">
+                <h2>Content Management</h2>
+                
+                <div class="card">
+                    <h3>Edit Website Content</h3>
+                    <div class="form-group">
+                        <label>Select Section to Edit</label>
+                        <select id="contentSection" class="form-input" onchange="loadContent()">
+                            <option value="hero-heading">Hero Section - Heading</option>
+                            <option value="hero-para">Hero Section - Paragraph</option>
+                            <option value="discover-heading">Discover Section - Heading</option>
+                            <option value="discover-para">Discover Section - Paragraph</option>
+                            <option value="innovative-heading">Innovative Section - Heading</option>
+                            <option value="innovative-para">Innovative Section - Paragraph</option>
+                            <option value="property-heading">Property Section - Heading</option>
+                            <option value="property-para">Property Section - Paragraph</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Content Text</label>
+                        <textarea id="contentText" class="form-input" rows="4" placeholder="Enter new content..."></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label>Preview</label>
+                        <div class="content-preview" id="contentPreview">
+                            Preview will appear here...
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="updateContent()">
+                        <i class="fas fa-save"></i> Update Content
+                    </button>
+                </div>
+            </div>
+
+            <!-- Color Management Tab -->
+            <div class="tab-content" id="color-management">
+                <h2>Color Management</h2>
+                
+                <div class="card">
+                    <h3>Change Theme Colors</h3>
+                    <p>Click on a color to change the website's primary color scheme:</p>
+                    
+                    <div class="color-palette">
+                        <div class="color-option active" style="background: #B7E08A;" data-color="#B7E08A">
+                            <span>Green</span>
+                            <small>Current</small>
+                        </div>
+                        <div class="color-option" style="background: #FF6B6B;" data-color="#FF6B6B">
+                            <span>Red</span>
+                        </div>
+                        <div class="color-option" style="background: #4ECDC4;" data-color="#4ECDC4">
+                            <span>Teal</span>
+                        </div>
+                        <div class="color-option" style="background: #45B7D1;" data-color="#45B7D1">
+                            <span>Blue</span>
+                        </div>
+                        <div class="color-option" style="background: #96CEB4;" data-color="#96CEB4">
+                            <span>Mint</span>
+                        </div>
+                        <div class="color-option" style="background: #F9A826;" data-color="#F9A826">
+                            <span>Orange</span>
+                        </div>
+                    </div>
+                    
+                    <div class="color-preview">
+                        <h4>Preview:</h4>
+                        <div class="preview-element" id="colorPreviewElement">
+                            This is how your buttons will look with the selected color
+                        </div>
+                    </div>
+                    
+                    <button class="btn btn-primary" onclick="applyColorChanges()">
+                        <i class="fas fa-paint-brush"></i> Apply Color Changes
+                    </button>
+                </div>
+            </div>
+
+            <!-- Settings Tab -->
+            <div class="tab-content" id="settings">
+                <h2>Admin Settings</h2>
+                
+                <div class="card">
+                    <h3>System Information</h3>
+                    <div class="system-info">
+                        <div class="info-item">
+                            <span>Admin Panel Version:</span>
+                            <strong>1.0.0</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Last Login:</span>
+                            <strong id="lastLogin">Never</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Firebase Status:</span>
+                            <strong id="firebaseStatus">Connected</strong>
+                        </div>
+                        <div class="info-item">
+                            <span>Total Properties:</span>
+                            <strong id="systemProperties">0</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>Quick Guide</h3>
+                    <div class="guide-content">
+                        <h4>How to use the Admin Panel:</h4>
+                        <ol>
+                            <li><strong>Property Management:</strong> Add, edit, or delete property listings</li>
+                            <li><strong>Content Management:</strong> Update website text content</li>
+                            <li><strong>Color Management:</strong> Change the theme colors</li>
+                            <li><strong>Use Sample Data:</strong> Click "Add Sample Properties" to get started quickly</li>
+                        </ol>
+                        <p><strong>Note:</strong> All changes are saved to your browser's local storage and will appear on the main website immediately.</p>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="./admin-dashboard.js"></script>
+</body>
+</html>

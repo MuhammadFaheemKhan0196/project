@@ -1,0 +1,1163 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Sora", sans-serif;
+}
+
+body {
+    overflow-x: hidden;
+    background-color: #FFFFFF;
+}
+
+/* Admin Access Button */
+.admin-access {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 1000;
+}
+
+.admin-btn {
+    background: #B7E08A;
+    color: #000;
+    padding: 10px 15px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.admin-btn:hover {
+    background: #a0d071;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Dynamic Color Theme */
+:root {
+    --primary-color: #B7E08A;
+}
+
+/* Apply dynamic colors to elements */
+.btn1, .btn6, .nav-bar .btn, .Discover .btn1, .cta-content button, .quote-btn {
+    background-color: var(--primary-color) !important;
+}
+
+/* Hero Section */
+.hero-section .nav-bar .bar {
+    display: none;
+}
+
+.hero-section {
+    background-color: #F6F3F3;
+    height: 700px;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+    padding: 0 2rem;
+}
+
+.nav-bar .logo {
+    font-family: "Playball", cursive;
+    font-weight: 600;
+    font-size: 25px;
+    color: #111111;
+}
+
+.nav-bar .link {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 50px;
+}
+
+.nav-bar .link a {
+    color: #7F879E;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.nav-bar .link a:hover {
+    color: #111111;
+}
+
+.nav-bar .btn {
+    width: 140px;
+    height: 46px;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.nav-bar .btn:hover {
+    background-color: #a0d071;
+}
+
+/* Flex Container */
+.flex-container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 2rem;
+    height: calc(700px - 80px);
+}
+
+.flex-container .content {
+    flex: 1;
+    max-width: 600px;
+    text-align: center;
+}
+
+.flex-container .content .heading {
+    font-family: "Sora", sans-serif;
+    font-weight: 700;
+    font-size: 56px;
+    color: #000000;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.flex-container .para {
+    font-family: "Sora", sans-serif;
+    font-weight: 400;
+    line-height: 160%;
+    margin-bottom: 30px;
+    color: #666;
+}
+
+.flex-container .img {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.flex-container .img img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.flex-container .content .btn {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+.flex-container .content .btn .btn1 {
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.flex-container .content .btn .btn2 {
+    padding: 12px 24px;
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Discover Section */
+.Discover {
+    background-color: #FFFFFF;
+    padding: 80px 2rem;
+}
+
+.Discover .discover-content {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto 50px;
+}
+
+.Discover .discover-content .heading {
+    flex: 1;
+    font-size: 40px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.Discover .discover-content .discover-para {
+    flex: 1;
+    font-family: "Sora", sans-serif;
+    font-weight: 400;
+    line-height: 150%;
+    text-align: center;
+    color: #666;
+}
+
+.Discover .grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 50px;
+}
+
+.Discover .grid-container .card1 {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.grid-container .icon {
+    background-color: #f8f9fa;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 20px;
+    font-size: 24px;
+}
+
+.Discover .grid-container .heading {
+    font-size: 24px;
+    font-weight: 800;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.Discover .grid-container .para {
+    font-family: "Sora", sans-serif;
+    font-weight: 400;
+    line-height: 150%;
+    color: #666;
+}
+
+.Discover .btn {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.Discover .btn1 {
+    padding: 15px 30px;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.Discover .btn2 {
+    padding: 15px 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* Simplify Section */
+.simplify {
+    background: #FFFFFF;
+    padding: 80px 2rem;
+}
+
+.simplify .content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.simplify .content .heading {
+    font-size: 48px;
+    line-height: 120%;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.simplify .content .para {
+    line-height: 150%;
+    color: #666;
+    font-size: 18px;
+}
+
+.simplify-card .simplify-card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.simplify-card .car1 {
+    text-align: center;
+}
+
+.simplify-card .car1 .img-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.simplify-card .car1 .heading-card {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.simplify-card .car1 .para-card {
+    line-height: 150%;
+    color: #666;
+}
+
+/* Innovative Section */
+.innovative {
+    background-color: black;
+    padding: 80px 2rem;
+    color: white;
+}
+
+.innovative .innovative-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 50px;
+}
+
+.innovative .innovative-container .innovative-heading {
+    font-size: 48px;
+    font-weight: bold;
+    flex: 1;
+}
+
+.innovative .innovative-container .innovative-para {
+    flex: 1;
+    line-height: 150%;
+    color: #FFFFFF;
+}
+
+.innovative .innovative-container .innovative-para button {
+    padding: 12px 24px;
+    background-color: var(--primary-color);
+    border: none;
+    border-radius: 8px;
+    font-weight: 700;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.initative-flex .initative-flex-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 50px auto 0;
+    text-align: center;
+}
+
+.initative-flex .initative-flex-container .initative-flex-container1 .p1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* Property Section */
+.property {
+    padding: 80px 2rem;
+    background: #f8f9fa;
+}
+
+.property .property-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.property .property-content .para1 {
+    font-weight: 600;
+    font-size: 16px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.property .property-content .heading {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.property .property-content .para2 {
+    line-height: 150%;
+    color: #666;
+    font-size: 18px;
+}
+
+.property-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.property-grid .property-grid-card-parent {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.property-grid-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.property-grid-card:hover {
+    transform: translateY(-5px);
+}
+
+.property-grid-card .img {
+    width: 100%;
+    height: 250px;
+}
+
+.property-grid-card .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.property-grid-card .content {
+    padding: 20px;
+}
+
+.property-grid-card .para1 {
+    font-weight: bold;
+    font-size: 18px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.property-grid-card .para2 {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 8px;
+}
+
+.property-grid-card .para3 {
+    font-weight: bold;
+    color: var(--primary-color);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.property-grid-card button {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid var(--primary-color);
+    border-radius: 8px;
+    background: white;
+    color: #333;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.property-grid-card button:hover {
+    background: var(--primary-color);
+    color: #000;
+}
+
+/* Customer Section */
+.customer {
+    background-color: #FFEEEE;
+    padding: 80px 2rem;
+    text-align: center;
+}
+
+.customer .heading {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.customer .star {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    color: #ffd700;
+}
+
+.customer .para {
+    font-weight: bold;
+    line-height: 150%;
+    font-size: 20px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    color: #333;
+}
+
+.customer .customer-review {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.customer .customer-review .img {
+    width: 56px;
+    height: 56px;
+}
+
+.customer .customer-review .img img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.customer .customer-review .content .p1 {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.customer .customer-review .content .p2 {
+    color: #666;
+}
+
+/* FAQ Section */
+.faqs {
+    background-color: white;
+    padding: 80px 2rem;
+}
+
+.faq {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto 50px;
+}
+
+.faq1 {
+    color: #F59A74;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.faq2 {
+    font-size: 44px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.faq3 {
+    color: #666;
+    font-size: 18px;
+}
+
+.faq-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto 50px;
+}
+
+.faq-grid .faq-grid1 {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    border: 2px solid #f6f8f9;
+    grid-row: span 2;
+}
+
+.faq-grid .faq-grid1 .heading {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.faq-grid .faq-grid1 .para {
+    color: #7F879E;
+    line-height: 150%;
+    margin-bottom: 15px;
+}
+
+.read-more {
+    color: blue;
+    background-color: white;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.faq-grid .faq-grid2,
+.faq-grid .faq-grid3,
+.faq-grid .faq-grid4,
+.faq-grid .faq-grid5 {
+    background: white;
+    padding: 20px;
+    border-radius: 16px;
+    border: 2px solid #f6f8f9;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.faq-grid .faq-grid2:hover,
+.faq-grid .faq-grid3:hover,
+.faq-grid .faq-grid4:hover,
+.faq-grid .faq-grid5:hover {
+    background: #f8f9fa;
+}
+
+.quote-btn {
+    display: block;
+    margin: 0 auto;
+    height: 70px;
+    width: 200px;
+    background-color: var(--primary-color);
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+/* CTA Section */
+.cta {
+    background: linear-gradient(135deg, #0d0f1a 70%, #0a1f44);
+    padding: 80px 2rem;
+    text-align: center;
+}
+
+.cta .cta-content {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.cta .cta-content .cta-heading {
+    font-size: 36px;
+    font-weight: bold;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.cta .cta-content .cta-para {
+    color: #F4F2FF;
+    line-height: 28px;
+    margin-bottom: 30px;
+}
+
+.cta-content button {
+    background-color: var(--primary-color);
+    padding: 14px 30px;
+    border-radius: 18px;
+    border: none;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer {
+    background-color: #111111;
+    padding: 80px 2rem 40px;
+    color: white;
+}
+
+.footer .footer-flex {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 50px;
+}
+
+.footer .footer-flex .footer-content .heading {
+    font-size: 32px;
+    font-family: "Playball", cursive;
+    margin-bottom: 20px;
+}
+
+.footer .footer-flex .footer-content .email,
+.footer .footer-flex .footer-content .location {
+    color: #7F879E;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.footer .footer-flex .footer-table {
+    flex: 1;
+}
+
+.footer .footer-flex .footer-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.footer .footer-flex .footer-table th {
+    text-align: left;
+    padding: 10px 15px;
+    color: white;
+    font-weight: 600;
+}
+
+.footer .footer-flex .footer-table td {
+    padding: 10px 15px;
+    color: #7F879E;
+}
+
+.copy-Right {
+    text-align: center;
+    margin-top: 60px;
+    color: white;
+    padding-top: 20px;
+    border-top: 1px solid #333;
+}
+
+/* Loading States */
+.loading-properties {
+    text-align: center;
+    padding: 40px;
+    font-size: 18px;
+    color: #666;
+    grid-column: 1 / -1;
+}
+
+/* ==================== */
+/* MEDIA QUERIES - FIXED */
+/* ==================== */
+
+/* Tablet Devices (768px - 1024px) */
+@media screen and (max-width: 1024px) {
+    body, html {
+        overflow-x: hidden;
+    }
+
+    /* Navigation */
+    .nav-bar {
+        padding: 0 1rem;
+    }
+
+    .nav-bar .link {
+        gap: 30px;
+    }
+
+    /* Hero Section */
+    .flex-container {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+        padding: 40px 1rem;
+    }
+
+    .flex-container .content .heading {
+        font-size: 36px;
+        width: 100%;
+        height: auto;
+    }
+
+    .flex-container .para {
+        width: 100%;
+    }
+
+    .flex-container .img {
+        margin-top: 30px;
+    }
+
+    .flex-container .img img {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    /* Discover Section */
+    .Discover .discover-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .Discover .discover-content .heading,
+    .Discover .discover-content .discover-para {
+        width: 100%;
+        position: static;
+    }
+
+    .Discover .grid-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .Discover .btn {
+        position: static;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    /* Simplify Section */
+    .simplify .content .heading,
+    .simplify .content .para {
+        width: 100%;
+        position: static;
+        text-align: center;
+    }
+
+    .simplify-card .simplify-card-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    /* Innovative Section */
+    .innovative .innovative-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .innovative .innovative-container .innovative-heading,
+    .innovative .innovative-container .innovative-para {
+        width: 100%;
+        position: static;
+    }
+
+    .initative-flex .initative-flex-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    /* Property Section */
+    .property .property-content {
+        position: static;
+        width: 100%;
+    }
+
+    .property .property-content .para1,
+    .property .property-content .heading,
+    .property .property-content .para2 {
+        position: static;
+        width: 100%;
+    }
+
+    .property-grid .property-grid-card-parent {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    /* FAQ Section */
+    .faq-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .faq-grid .faq-grid1 {
+        grid-row: auto;
+    }
+
+    /* Footer */
+    .footer .footer-flex {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .footer .footer-content {
+        padding-left: 0;
+        text-align: center;
+    }
+}
+
+/* Mobile Devices (up to 767px) */
+@media screen and (max-width: 767px) {
+    /* Admin Button */
+    .admin-access {
+        top: 10px;
+        right: 10px;
+    }
+
+    .admin-btn {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+
+    /* Navigation */
+    .nav-bar {
+        padding: 0 1rem;
+        height: 60px;
+    }
+
+    .nav-bar .link {
+        display: none;
+    }
+
+    .nav-bar .btn {
+        display: none;
+    }
+
+    .nav-bar .bar {
+        display: block;
+        font-size: 20px;
+    }
+
+    .nav-bar .logo {
+        position: static;
+        font-size: 20px;
+    }
+
+    /* Hero Section */
+    .hero-section {
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .flex-container {
+        padding: 20px 1rem;
+    }
+
+    .flex-container .content .heading {
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    .flex-container .para {
+        font-size: 16px;
+        margin-bottom: 20px;
+    }
+
+    .flex-container .content .btn {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .flex-container .content .btn .btn1,
+    .flex-container .content .btn .btn2 {
+        width: 100%;
+        max-width: 200px;
+        margin: 0 auto;
+    }
+
+    /* Discover Section */
+    .Discover {
+        padding: 40px 1rem;
+    }
+
+    .Discover .grid-container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .Discover .btn {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .Discover .btn1,
+    .Discover .btn2 {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    /* Simplify Section */
+    .simplify {
+        padding: 40px 1rem;
+    }
+
+    .simplify .content .heading {
+        font-size: 28px;
+    }
+
+    .simplify .content .para {
+        font-size: 16px;
+    }
+
+    .simplify-card .simplify-card-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Innovative Section */
+    .innovative {
+        padding: 40px 1rem;
+    }
+
+    .innovative .innovative-container .innovative-heading {
+        font-size: 32px;
+    }
+
+    .initative-flex .initative-flex-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /* Property Section */
+    .property {
+        padding: 40px 1rem;
+        height: auto !important;
+    }
+
+    .property .property-content .heading {
+        font-size: 32px;
+    }
+
+    .property-grid .property-grid-card-parent {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .property-grid-card .content {
+        position: static;
+        width: 100%;
+    }
+
+    .property-grid-card .para1,
+    .property-grid-card .para2,
+    .property-grid-card .para3 {
+        position: static;
+        width: 100%;
+    }
+
+    .property-grid-card button {
+        width: 100% !important;
+        margin: 10px 0;
+    }
+
+    /* Customer Section */
+    .customer {
+        padding: 40px 1rem;
+    }
+
+    .customer .heading {
+        font-size: 32px;
+    }
+
+    .customer .para {
+        font-size: 16px;
+        width: 100%;
+    }
+
+    .customer .customer-review {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    /* FAQ Section */
+    .faqs {
+        padding: 40px 1rem;
+    }
+
+    .faq2 {
+        font-size: 28px;
+    }
+
+    .faq-grid .faq-grid1,
+    .faq-grid .faq-grid2,
+    .faq-grid .faq-grid3,
+    .faq-grid .faq-grid4,
+    .faq-grid .faq-grid5 {
+        width: 100%;
+        margin: 0;
+    }
+
+    .quote-btn {
+        width: 100%;
+        max-width: 300px;
+        margin: 20px auto;
+    }
+
+    /* CTA Section */
+    .cta {
+        padding: 40px 1rem;
+    }
+
+    .cta .cta-content .cta-heading {
+        font-size: 28px;
+    }
+
+    .cta .cta-content .cta-para {
+        font-size: 16px;
+        width: 100%;
+    }
+
+    .cta-content button {
+        width: 100%;
+        max-width: 200px;
+    }
+
+    /* Footer */
+    .footer {
+        padding: 40px 1rem 20px;
+    }
+
+    .footer .footer-flex .footer-table {
+        overflow-x: auto;
+    }
+
+    .footer .footer-flex .footer-table table {
+        min-width: 500px;
+    }
+
+    .copy-Right {
+        margin-top: 30px;
+    }
+
+    .copy-Right p {
+        width: 100%;
+        text-align: center;
+    }
+}
+
+/* Small Mobile Devices (up to 480px) */
+@media screen and (max-width: 480px) {
+    .flex-container .content .heading {
+        font-size: 24px;
+    }
+
+    .Discover .discover-content .heading {
+        font-size: 24px;
+    }
+
+    .simplify .content .heading {
+        font-size: 24px;
+    }
+
+    .innovative .innovative-container .innovative-heading {
+        font-size: 24px;
+    }
+
+    .property .property-content .heading {
+        font-size: 24px;
+    }
+
+    .customer .heading {
+        font-size: 24px;
+    }
+
+    .faq2 {
+        font-size: 24px;
+    }
+
+    .admin-btn {
+        font-size: 11px;
+        padding: 6px 10px;
+    }
+}

@@ -1,0 +1,153 @@
+
+/* Fonts */
+body {
+    font-family: 'Sora', sans-serif;
+    margin: 0;
+    background-color: #F6F3F3;
+}
+
+/* Container */
+.admin-container {
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    background-color: #111111;
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    font-family: 'Playball', cursive;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar ul li {
+    margin: 20px 0;
+}
+
+.sidebar ul li a {
+    color: #B7E08A;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.sidebar ul li a.logout {
+    color: #FF4C4C;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 40px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 36px;
+    margin: 0;
+}
+
+.btn {
+    background-color: #B7E08A;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background-color: #A3D377;
+}
+
+/* Property List */
+.property-list {
+    margin-top: 30px;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Property Card */
+.property-card {
+    background-color: white;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
+}
+
+.property-card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+.property-card h3 {
+    margin: 10px 0 5px;
+}
+
+.property-card p {
+    margin: 5px 0;
+    font-size: 14px;
+    color: #555555;
+}
+
+.property-card .actions {
+    margin-top: 10px;
+}
+
+.property-card .actions button {
+    background-color: #B7E08A;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 5px;
+    font-size: 14px;
+}
+
+.property-card .actions button.edit {
+    background-color: #FFA500;
+}
+
+.property-card .actions button.delete {
+    background-color: #FF4C4C;
+}
+
+.property-card .actions button:hover {
+    opacity: 0.8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .admin-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+    }
+    .property-list {
+        grid-template-columns: 1fr;
+    }
+}

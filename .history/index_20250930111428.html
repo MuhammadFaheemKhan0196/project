@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AyEstate</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playball&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="./style.css">
+
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="nav-bar">
+      <div class="logo"><p>AyEstate</p></div>
+      <div class="link">
+        <a href="./index.html" class="active">Home</a>
+        <a href="./Listings.html">Listing</a>
+        <a href="./DetailProperty.html">Company</a>
+        <a href="./blog.html">Blog</a>
+        <a href="./article.html">About Us</a>
+      </div>
+      <button class="btn">Contact Us</button>
+      <div class="bar"><i class="fa-solid fa-bars"></i></div>
+    </div>
+
+    <div class="flex-container">
+      <div class="content">
+        <p class="heading">Discover Your Dream Home Today</p>
+        <p class="para">
+          Find the perfect property that suits your lifestyle. Our real estate service offers
+          unique selling propositions that set us apart from the competition. Find your perfect home today!
+        </p>
+        <div class="btn" style="display:flex;">
+          <button class="btn1">Explore Now</button>
+          <button class="btn2">Learn More</button>
+        </div>
+      </div>
+      <div class="img"><img src="./images/1 img.png.jpg" alt="Hero Image"></div>
+    </div>
+  </section>
+
+  <!-- Discover Section -->
+  <!-- (your existing Discover, Simplify, Innovative, Property, Customer, FAQ, CTA, Footer sections go here — unchanged) -->
+
+  <!-- 🔹 Firestore Cards Container -->
+  <section class="property">
+    <div class="property-content">
+      <div class="para1"><p>Find</p></div>
+      <div class="heading"><p>Properties</p></div>
+      <div class="para2"><p>Explore our curated list of properties and find your dream home.</p></div>
+    </div>
+
+    <!-- This is where Firestore properties will load -->
+    <div id="cardsContainer" class="property-grid"></div>
+  </section>
+
+  <!-- Scripts -->
+  <script type="module" src="./firebase.js"></script>
+  <script type="module" src="./index.js"></script>
+</body>
+</html>
