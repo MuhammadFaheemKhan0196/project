@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AyEstate - Find Your Dream Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playball&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <!-- Admin Access Button -->
+    <div class="admin-access">
+        <a href="./admin-login.html" class="admin-btn">
+            <i class="fas fa-cog"></i> Admin Panel
+        </a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="logo">  
+            <p>AyEstate</p>
+        </div>
+        <div class="nav-links">
+            <a href="./index.html" class="active">Home</a>
+            <a href="./Listings.html">Listing</a>
+            <a href="./DetailProperty.html">Properties</a>
+            <a href="./blog.html">Blog</a>
+            <a href="./aboutUs.html">About Us</a>
+        </div>
+        <button class="btn" onclick="showContactModal()">Contact Us</button>
+        <div class="mobile-menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Discover Your Dream Home Today</h1>
+                <p>Find the perfect property that suits your lifestyle. Our real estate service offers unique selling propositions that set us apart from the competition.</p>
+                <div class="hero-buttons">
+                    <button class="btn-primary" onclick="scrollToSection('properties')">Explore Now</button>
+                    <button class="btn-secondary" onclick="showLearnMoreModal()">Learn More</button>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="./images/hero-image.jpg" alt="Luxury Home" id="hero-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Find Your Dream Property With Us</h2>
+                <p>At our real estate agency, we offer a range of services to help you with your property needs.</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Property Buying</h3>
+                    <p>Expert guidance for buying properties with smooth transactions.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                    <h3>Property Selling</h3>
+                    <p>Maximize your property value with our selling expertise.</p>
+                </div>
+                
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Property Valuation</h3>
+                    <p>Accurate market valuations for informed decisions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section class="properties-section" id="properties">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Featured</span>
+                <h2>Properties</h2>
+                <p>Explore our curated list of properties and find your dream home.</p>
+            </div>
+            
+            <div class="properties-grid" id="propertiesContainer">
+                <div class="loading">Loading properties...</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>AyEstate</h3>
+                    <p>hello.ayestate@example.com</p>
+                    <p>(+1) 2345 6789</p>
+                    <p>4140 Parker Rd. Allentown, New Mexico 31134</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Pages</h4>
+                        <a href="./Listings.html">Listings</a>
+                        <a href="./aboutUs.html">About us</a>
+                        <a href="./blog.html">Blog</a>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Support</h4>
+                        <a href="./DetailProperty.html">Properties</a>
+                        <a href="#">FAQ</a>
+                        <a href="./contactUs.html">Contact Us</a>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Platform</h4>
+                        <a href="#">Official Website</a>
+                        <a href="#">Play Store</a>
+                        <a href="#">App Store</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 AyEstate. All rights reserved. | Faheem Sufyan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>

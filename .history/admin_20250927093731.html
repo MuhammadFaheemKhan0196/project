@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin-wrapper">
+    <aside class="sidebar">
+      <h2>Admin</h2>
+      <nav>
+        <a href="#">Dashboard</a>
+        <a href="#">Items</a>
+        <a href="#" class="logout">Logout</a>
+      </nav>
+      <p class="small-note">Admin Panel</p>
+    </aside>
+
+    <main class="main">
+      <div class="box">
+        <h3>Add / Edit Item</h3>
+        <form id="itemForm">
+          <input type="text" id="name" placeholder="Item Name" required>
+          <input type="text" id="category" placeholder="Category" required>
+          <input type="number" id="price" placeholder="Price" required>
+          <input type="text" id="image" placeholder="Image URL" required>
+          <button type="submit" id="submitBtn">Add Item</button>
+        </form>
+      </div>
+
+      <div class="box">
+        <h3>Items List</h3>
+        <table>
+          <thead>
+            <tr><th>Name</th><th>Category</th><th>Price</th><th>Image</th><th>Actions</th></tr>
+          </thead>
+          <tbody id="itemsTable"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <!-- Firebase SDK -->
+  <script type="module" src="firebase.js"></script>
+  <script type="module" src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Beach Villa - AyEstate</title>
+    <link href="https://fonts.googleapis.com/css2?family=Sora:wght@100..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playball&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
+    <link rel="stylesheet" href="./DetailProperty.css">
+</head>
+<body>
+    <!-- Admin Access Button -->
+    <div class="admin-access">
+        <a href="./admin-login.html" class="admin-btn">
+            <i class="fas fa-cog"></i> Admin Panel
+        </a>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <div class="logo">  
+            <p>AyEstate</p>
+        </div>
+        <div class="nav-links">
+            <a href="./index.html">Home</a>
+            <a href="./Listings.html">Listing</a>
+            <a href="./DetailProperty.html" class="active">Properties</a>
+            <a href="./blog.html">Blog</a>
+            <a href="./aboutUs.html">About Us</a>
+        </div>
+        <button class="btn" onclick="showContactModal()">Contact Us</button>
+        <div class="mobile-menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Property Header -->
+    <section class="property-header">
+        <div class="container">
+            <div class="property-info">
+                <div class="property-main-info">
+                    <h1>Luxury Beach Villa</h1>
+                    <p class="property-description">Experience the ultimate in beachfront luxury with breathtaking ocean views and premium amenities.</p>
+                    <div class="property-tags">
+                        <span class="tag">Beachfront</span>
+                        <span class="tag">Modern</span>
+                        <span class="tag">Spacious</span>
+                    </div>
+                </div>
+                <div class="property-details">
+                    <div class="detail-group">
+                        <div class="client-info">
+                            <p class="detail-label">Client</p>
+                            <p class="detail-value">John Doe</p>
+                        </div>
+                        <div class="date-info">
+                            <p class="detail-label">Date</p>
+                            <p class="detail-value">March 2024</p>
+                        </div>
+                    </div>
+                    <div class="detail-group">
+                        <div class="location-info">
+                            <p class="detail-label">Location</p>
+                            <p class="detail-value">Bali, Indonesia</p>
+                        </div>
+                        <div class="price-info">
+                            <p class="detail-label">Price</p>
+                            <p class="detail-value">$3,000,000</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Gallery -->
+    <section class="property-gallery">
+        <div class="container">
+            <div class="main-image">
+                <img src="./images/property-detail-1.jpg" alt="Luxury Beach Villa" id="mainPropertyImage">
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Description -->
+    <section class="property-description-section">
+        <div class="container">
+            <div class="description-content">
+                <div class="description-text">
+                    <h2>Stunning Property with Luxurious Amenities</h2>
+                    <div class="description-paragraphs">
+                        <p>Morbi sed imperdiet in ipsum, adipiscing elit dui lectus. Tellus id scelerisque est ultricies ultricies. Duis est sit sed leo nisl, blandit elit sagittis. Quisque tristique consequat quam sed. Nisl at scelerisque amet nulla purus habitasse.</p>
+                        <p>Nunc sed faucibus bibendum feugiat sed interdum. Ipsum egestas condimentum mi massa. In tincidunt pharetra consectetur sed duis facilisis metus. Etiam egestas in nec sed et. Quis lobortis at sit dictum eget nibh tortor commodo cursus.</p>
+                        <p>Odio felis sagittis, morbi feugiat tortor vitae feugiat fusce aliquet. Nam elementum urna nisi aliquet erat dolor enim. Ornare id morbi eget ipsum. Aliquam senectus neque ut id eget consectetur dictum. Donec posuere pharetra odio consequat scelerisque et, nunc tortor.</p>
+                    </div>
+                </div>
+                <div class="description-gallery">
+                    <div class="gallery-image">
+                        <img src="./images/property-detail-2.jpg" alt="Property Interior">
+                    </div>
+                    <div class="gallery-image">
+                        <img src="./images/property-detail-3.jpg" alt="Property Exterior">
+                    </div>
+                    <div class="gallery-image">
+                        <img src="./images/property-detail-4.jpg" alt="Property Amenities">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Luxury Features -->
+    <section class="luxury-features">
+        <div class="container">
+            <div class="luxury-content">
+                <div class="luxury-text">
+                    <span class="section-label">Luxury</span>
+                    <h2>Experience the Perfect Blend of Comfort and Style</h2>
+                    <p>Welcome to our stunning property! With a beautiful image gallery, immersive virtual tour, and outstanding features, this is the perfect place to call home. Explore the spacious rooms, modern amenities, and convenient location that make this property truly exceptional.</p>
+                    <div class="luxury-buttons">
+                        <button class="btn-primary" onclick="showLearnMoreModal()">Learn More</button>
+                        <button class="btn-secondary" onclick="showContactModal()">Contact <i class="fas fa-chevron-right"></i></button>
+                    </div>
+                </div>
+                <div class="luxury-image">
+                    <img src="./images/luxury-feature.jpg" alt="Luxury Features">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Features -->
+    <section class="property-features-section">
+        <div class="container">
+            <h2>Property Features</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-swimming-pool"></i>
+                    <h3>Infinity Pool</h3>
+                    <p>Stunning infinity pool with ocean views</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-utensils"></i>
+                    <h3>Gourmet Kitchen</h3>
+                    <p>Modern kitchen with premium appliances</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-spa"></i>
+                    <h3>Spa & Wellness</h3>
+                    <p>Private spa and wellness area</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-car"></i>
+                    <h3>Parking</h3>
+                    <p>Secure parking for 4 vehicles</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-wifi"></i>
+                    <h3>Smart Home</h3>
+                    <p>Fully integrated smart home system</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>Security</h3>
+                    <p>24/7 security and surveillance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>AyEstate</h3>
+                    <p>hello.ayestate@example.com</p>
+                    <p>(+1) 2345 6789</p>
+                    <p>4140 Parker Rd. Allentown, New Mexico 31134</p>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-column">
+                        <h4>Pages</h4>
+                        <a href="./Listings.html">Listings</a>
+                        <a href="./aboutUs.html">About us</a>
+                        <a href="./blog.html">Blog</a>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Support</h4>
+                        <a href="./DetailProperty.html">Properties</a>
+                        <a href="#">FAQ</a>
+                        <a href="./contactUs.html">Contact Us</a>
+                    </div>
+                    
+                    <div class="link-column">
+                        <h4>Platform</h4>
+                        <a href="#">Official Website</a>
+                        <a href="#">Play Store</a>
+                        <a href="#">App Store</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 AyEstate. All rights reserved. | Faheem Sufyan</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="./DetailProperty.js"></script>
+</body>
+</html>

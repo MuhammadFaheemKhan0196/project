@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AyEstate - Find Your Dream Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav container">
+            <div class="logo">
+                <i class="fas fa-home"></i>
+                <span>AyEstate</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="properties.html">Properties</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="admin.html" class="btn-admin">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1 id="page-title">Discover Your Dream Home</h1>
+                <p id="page-description">Find the perfect property that suits your lifestyle</p>
+                <a href="properties.html" class="btn btn-primary">View Properties</a>
+            </div>
+        </section>
+
+        <!-- Featured Properties -->
+        <section class="featured-properties">
+            <div class="container">
+                <h2>Featured Properties</h2>
+                <p class="section-subtitle">Handpicked selection of premium properties</p>
+                <div class="properties-grid" id="featuredProperties">
+                    <!-- Properties loaded automatically from admin data -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Latest Articles -->
+        <section class="latest-articles">
+            <div class="container">
+                <h2>Latest Articles</h2>
+                <p class="section-subtitle">Stay updated with real estate insights</p>
+                <div class="articles-grid" id="latestArticles">
+                    <!-- Articles loaded automatically from admin data -->
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 AyEstate. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="website-data.js"></script>
+</body>
+</html>
